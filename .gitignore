@@ -1,0 +1,24 @@
+git init
+curl https://www.toptal.com/developers/gitignore/api/java,maven,intellij,eclipse > .gitignore
+git add .
+git commit -m "Initial commit - Spring Boot e-commerce project"
+git remote add origin https://github.com/your-username/ecommerce-springboot.git
+git branch -M main
+git push -u origin main
+# E-Commerce Spring Boot Project
+
+A complete backend for an e-commerce platform built with Spring Boot 3, JPA, Security (JWT), PostgreSQL, and Docker.
+
+## Run locally
+```bash
+mvn spring-boot:run
+docker-compose up --build
+
+Then commit and push:
+```bash
+git add README.md
+git commit -m "Add project README"
+git push
+git add .
+git commit -m "Describe your update"
+git push
